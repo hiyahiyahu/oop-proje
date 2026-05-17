@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "Ana Sayfa";
+}
+
+<div class="text-center" style="padding-top: 150px; padding-bottom: 150px;">
+    <h1 class="display-1 fw-bold" style="color: #2c3e50; letter-spacing: 10px; text-shadow: 2px 2px 5px rgba(0,0,0,0.1);">
+        KÜTÜPAHEN
+    </h1>
+    
+    <p class="lead mt-3 mb-5" style="font-size: 1.5rem; color: #34495e; font-weight: 300;">
+        Bilginin dijital adresi.
+    </p>
+
+    <div class="d-grid gap-3 d-sm-flex justify-content-sm-center mt-5">
+        <a asp-controller="Kitap" asp-action="Index" class="btn btn-primary btn-lg px-5 py-3 shadow-lg border-0" style="border-radius: 30px;">
+            Kitap Yönetimi
+        </a>
+        <a asp-controller="Uye" asp-action="Index" class="btn btn-outline-dark btn-lg px-5 py-3 shadow-lg" style="border-radius: 30px; background-color: rgba(255,255,255,0.5);">
+            Üye Yönetimi
+        </a>
+    </div>
+</div>

@@ -1,0 +1,10 @@
+﻿@model proje123.Models.Kitap
+<h2>Kitap Sil</h2>
+<h4>Bu kitabı silmek istediğinize emin misiniz?</h4>
+<p><strong>@Model.KitapAdi</strong></p>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Sil</button>
+    <a asp-action="Index" class="btn btn-secondary">İptal</a>
+</form>

@@ -1,0 +1,23 @@
+﻿@model proje123.Models.Kitap
+<h2>Kitap Düzenle</h2>
+
+<form asp-action="Edit">
+    <input type="hidden" asp-for="Id" />
+    <div class="mb-3">
+        <label>Kitap Adı</label>
+        <input asp-for="KitapAdi" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label>Yazar</label>
+        <input asp-for="Yazar" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label>Sayfa Sayısı</label>
+        <input asp-for="SayfaSayisi" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label>Yayın Yılı</label>
+        <input asp-for="YayinYili" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary">Güncelle</button>
+</form>
